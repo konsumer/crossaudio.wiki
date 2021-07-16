@@ -1,5 +1,3 @@
-# Getting Started
-
 This is meant to be a simple tutorial on getting started with [crossaudio](https://github.com/konsumer/crossaudio).
 
 
