@@ -33,7 +33,7 @@ If you intend to do any sequencing, you should also install [web-audio-scheduler
 
 The basic idea is to emulate the [web audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API), if it's native. This allows you to use the same synth code everywhere.
 
-The basic structure is `function(context, params)` where `context` is an audio-context and `params` is a special reactive object (so synth can subscribe to changes.) I have made a few [examples](https://github.com/konsumer/crossaudio/examples).
+The basic structure is `function(context, params)` where `context` is an audio-context and `params` is a special reactive object (so synth can subscribe to changes.) I have made a few [examples](https://github.com/konsumer/crossaudio/tree/main/examples).
 
 Here is a minimal, but complete synth that will make a sine-wave that randomly changes frequency:
 
