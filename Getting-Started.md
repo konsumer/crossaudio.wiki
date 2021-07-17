@@ -101,7 +101,7 @@ You could then run this with frequency bound to MIDI CC1, like this:
 crossaudio synth.js --frequency=1
 ```
 
-If you wanted a standalone synth that can sequence it's own random MIDI notes, see the [sines example]https://github.com/konsumer/crossaudio/tree/main/examples/sines.js) which uses [web-audio-scheduler](http://mohayonao.github.io/web-audio-scheduler/) to schedule random notes.
+If you wanted a standalone synth that can sequence it's own random MIDI notes, see the [sines example](https://github.com/konsumer/crossaudio/tree/main/examples/sines.js) which uses [web-audio-scheduler](http://mohayonao.github.io/web-audio-scheduler/) to schedule random notes.
 
 If you want to see a similar thing, but inside a polyphonic MIDI wrapper, that listens to note on/off, see [midi example](https://github.com/konsumer/crossaudio/tree/main/examples/midi.js). This will expand the number of running oscillator voices to match the number of keys pressed down, so you can play chords and stuff.
 
