@@ -6,38 +6,27 @@ This is meant to be a simple tutorial on getting started with [crossaudio](https
 If you are making a CLI synth, there is a nice create-crossaudio-cli package, so you can do this:
 
 ```sh
-npm init crossaudio-cli myproject
-cd myproject
+npm init crossaudio
 ```
 
-If you are making a react app, I recommned just adding stuff to however you do that:
+It will ask you a few questions. If you know what kind of template you want, and hate questions:
 
 ```sh
-# here is one way, that uses webpack
-npx create-react-app myproject
-
-# here is another way that uses vite, which I prefer
-npm init vite@latest myproject -- --template react
-
-
-# once that is setup, add the lib
-cd myproject
-npm i @crossaudio/react
+npm init crossaudio -t react myproject
 ```
 
-In either type of project, I add this to my package.json, so I can use the new ES6 module syntax (in latest nodejs.):
+You can also manually add the CLI tool to any project:
 
-```json
-{
-  "type": "module"
-}
+```sh
+cd myproject
+npm i crossaudio
 ```
 
 If you intend to do any sequencing, you should also install [web-audio-scheduler](http://mohayonao.github.io/web-audio-scheduler/) and any other web-audio based tools (there are a ton on npm, search for "webaudio".) There are a ton of building-blocks in [web-audio-components](https://github.com/web-audio-components).
 
 ## make your first synth
 
-The basic idea is to emualate the [web audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API), if it's native. This allows you to use the same synth code everywhere.
+The basic idea is to emulate the [web audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API), if it's native. This allows you to use the same synth code everywhere.
 
 The basic structure is `function(context, params)` where `context` is an audio-context and `params` is a special reactive object (so synth can subscribe to changes.) I have made a few [examples](https://github.com/konsumer/crossaudio/examples).
 
