@@ -12,8 +12,13 @@ npm init crossaudio
 It will ask you a few questions. If you know what kind of template you want, and hate questions:
 
 ```sh
-npm init crossaudio -t react myproject
+npm init crossaudio -- --template react myproject
 ```
+
+Note the extra dashes.
+
+Also, if you set name, but leave off template, it will choose `cli` for you.
+
 
 You can also manually add the CLI tool to any project:
 
