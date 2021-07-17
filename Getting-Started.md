@@ -106,3 +106,5 @@ If you wanted a standalone synth that can sequence it's own random MIDI notes, s
 If you want to see a similar thing, but inside a polyphonic MIDI wrapper, that listens to note on/off, see [midi example](https://github.com/konsumer/crossaudio/tree/main/examples/midi.js). This will expand the number of running oscillator voices to match the number of keys pressed down, so you can play chords and stuff.
 
 For a web-only version that uses canvas to create a spectrograph, check out [spectrograph example](https://github.com/konsumer/crossaudio/tree/main/examples/spectrograph.html)
+
+The example in-use on [the website](http://konsumer.js.org/crossaudio/) is [here](https://github.com/konsumer/crossaudio/blob/main/packages/site/src/synth.js). It's an oscillator, filter, and amp to make a ncie filter-demo.
