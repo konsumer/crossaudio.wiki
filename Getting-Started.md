@@ -27,7 +27,7 @@ cd myproject
 npm i crossaudio
 ```
 
-If you intend to do any sequencing, you should also install [web-audio-scheduler](http://mohayonao.github.io/web-audio-scheduler/) and any other web-audio based tools (there are a ton on npm, search for "webaudio".) There are a ton of building-blocks in [web-audio-components](https://github.com/web-audio-components).
+If you intend to do any sequencing, you should also install [web-audio-scheduler](http://mohayonao.github.io/web-audio-scheduler/) and any other web-audio based tools (there are a ton on npm, search for "webaudio".) There are a ton of building-blocks in [web-audio-components](https://github.com/web-audio-components), any of which have been published on NPM, [here](https://github.com/npmcomponent?tab=repositories&q=web-audio-components-&type=&language=&sort=)
 
 ## make your first synth
 
