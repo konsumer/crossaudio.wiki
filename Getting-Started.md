@@ -3,7 +3,7 @@ This is meant to be a simple tutorial on getting started with [crossaudio](https
 
 ## first setup your project
 
-If you are making a CLI synth, there is a nice create-crossaudio-cli package, so you can do this:
+If you are making a CLI synth, there is a nice create-crossaudio CLI package, so you can do this:
 
 ```sh
 npm init crossaudio
