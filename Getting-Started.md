@@ -109,6 +109,4 @@ If you wanted a standalone synth that can sequence it's own random MIDI notes, s
 
 If you want to see a similar thing, but inside a polyphonic MIDI wrapper, that listens to note on/off, see [midi example](https://github.com/konsumer/crossaudio/tree/main/examples/midi.js). This will expand the number of running oscillator voices to match the number of keys pressed down, so you can play chords and stuff.
 
-You can see some completely standalone (no build needed, scripts pulled from CDN, etc) [here](https://github.com/konsumer/crossaudio/tree/main/packages/site/demos). These are also on [the website](http://konsumer.js.org/crossaudio/).
-
-The example in-use on [the website](http://konsumer.js.org/crossaudio/) is [here](https://github.com/konsumer/crossaudio/blob/main/packages/site/src/synth.js). It's an oscillator, filter, and amp to make a nice filter-demo.
+You can see some completely standalone (no build needed, scripts pulled from CDN, etc) [here](https://github.com/konsumer/crossaudio/tree/main/packages/site/demos). There are more dmeos on [the website](http://konsumer.js.org/crossaudio/). Some are react-based, some are vanilla web javascript, and with all of them you can run the synth in the CLI, too, if you want.
