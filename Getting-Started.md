@@ -12,7 +12,13 @@ npm init crossaudio
 It will ask you a few questions. If you know what kind of template you want, and hate questions:
 
 ```sh
-npx create_crossaudio --template react myproject
+npx create-crossaudio --template react myproject
+```
+
+You can see other options with this:
+
+```sh
+npx create-crossaudio --help
 ```
 
 Also, if you set name, but leave off template, it will choose `cli` for you.
