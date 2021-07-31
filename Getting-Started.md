@@ -2,7 +2,7 @@ This is meant to be a simple tutorial on getting started with [crossaudio](https
 
 ## install dependencies
 
-On linux, you will need libalsa and arecord to do audio/midi, so you should install that first:
+On linux, you will need alsa lib and arecord to do audio/midi, so you should install that first:
 
 ```
 sudo apt install -y alsa-utils libasound2-dev
