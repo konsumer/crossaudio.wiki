@@ -73,7 +73,7 @@ const p = new Params({
 
 // periodically update the frequency param, every second
 setInterval(() =>  {
-  p.frequency = 65 + (Math.random() * 800
+  p.frequency = 65 + (Math.random() * 800)
 }, 1000)
 
 play(synth, p)
